@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dojo Updates • Aryan Martial Arts</title>
+  <link rel="stylesheet" href="updates.css">
+  <meta name="description" content="Latest updates, announcements, and exam results from our martial arts classes." />
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <img src="Logo.png" alt="Aryan Martial Arts Logo" class="logo">
+      </a>
+      <nav class="nav" aria-label="Updates sections">
+        <a href="#latest" class="active">Latest News</a>
+        <a href="#updates">Class Updates</a>
+        <a href="#results">Exam Results</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero" aria-labelledby="page-title">
+      <h1 id="page-title">Aryan Martial Arts Updates</h1>
+      <p>Announcements, schedule changes, grading results, and event highlights.</p>
+
+      <div class="banner" role="status" aria-live="polite">
+        <span class="badge">⚠️ Notice</span>
+        <div>
+          <strong>Festival Week Timings (Dec 1 – 7):</strong> Evening batches start at <strong>6:30 PM</strong> instead of 6:00 PM. Kids classes unchanged.
+        </div>
+      </div>
+    </section>
+
+    <section id="latest" aria-labelledby="latest-title">
+      <header>
+        <h2 id="latest-title">Latest News</h2>
+        <div class="controls">
+          <input id="news-search" class="input" type="search" placeholder="Search news..." />
+          <select id="news-filter" class="select">
+            <option value="">All tags</option>
+            <option value="events">Events</option>
+            <option value="schedule">Schedule</option>
+            <option value="seminar">Seminar</option>
+            <option value="awards">Awards</option>
+          </select>
+          <button id="news-clear" class="btn secondary" type="button">Clear</button>
+        </div>
+      </header>
+
+      <div class="grid" id="news-grid">
+        <article class="card col-4" data-date="2025-11-05" data-tags="events">
+          <div class="meta"><span>Nov 5, 2025</span> • <span class="tag">Events</span></div>
+          <h3>Inter-Dojo Friendship Sparring Meet</h3>
+          <p>Open to Teens/Adults (all belts). Register at the front desk by Nov 25.</p>
+        </article>
+        <article class="card col-4" data-date="2025-10-28" data-tags="schedule">
+          <div class="meta"><span>Oct 28, 2025</span> • <span class="tag">Schedule</span></div>
+          <h3>New Morning Batch (Tue/Thu 6:30 AM)</h3>
+          <p>Light conditioning and kata focus. Trial class free this month.</p>
+        </article>
+        <article class="card col-4" data-date="2025-10-12" data-tags="seminar,awards">
+          <div class="meta"><span>Oct 12, 2025</span> • <span class="tag">Seminar</span> <span class="tag">Awards</span></div>
+          <h3>Self-Defense Workshop + Belt Ceremony</h3>
+          <p>Coach Asha’s workshop followed by our quarterly belt awards. Family welcome.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="updates" aria-labelledby="updates-title">
+      <header>
+        <h2 id="updates-title">Class Updates</h2>
+        <p class="hint">Routine schedule and facility updates.</p>
+      </header>
+
+      <div class="timeline" id="updates-list">
+        <div class="update" data-tags="schedule">
+          <div class="date">Nov 9, 2025</div>
+          <div>
+            <strong>Sunday open mat</strong> extended by 30 mins this week.
+            <div class="tags"><span class="tag">Schedule</span></div>
+          </div>
+        </div>
+        <div class="update" data-tags="events">
+          <div class="date">Nov 2, 2025</div>
+          <div>
+            <strong>Parents’ Day</strong> for kids class.
+            <div class="tags"><span class="tag">Events</span></div>
+          </div>
+        </div>
+        <div class="update" data-tags="note">
+          <div class="date">Oct 20, 2025</div>
+          <div>
+            Mats deep-cleaned — indoor shoes or barefoot only.
+            <div class="tags"><span class="tag">Note</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="results" aria-labelledby="results-title">
+      <header>
+        <h2 id="results-title">Exam Results</h2>
+        <div class="controls">
+          <input id="results-search" class="input" type="search" placeholder="Search by name or belt..." />
+          <select id="belt-filter" class="select">
+            <option value="">All belts</option>
+            <option>White</option>
+            <option>Yellow</option>
+            <option>Orange</option>
+            <option>Green</option>
+            <option>Blue</option>
+            <option>Purple</option>
+            <option>Brown</option>
+            <option>Black</option>
+          </select>
+          <button id="export-csv" class="btn" type="button">Export CSV</button>
+        </div>
+      </header>
+
+      <div class="table-wrap">
+        <table id="results-table">
+          <thead>
+            <tr>
+              <th data-sort="name">Name</th>
+              <th data-sort="belt">Belt</th>
+              <th data-sort="score">Score</th>
+              <th data-sort="date">Date</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Rohan Kumar</td><td>Yellow</td><td data-value="86">86</td><td data-value="2025-10-30">Oct 30, 2025</td><td class="status pass">Pass</td></tr>
+            <tr><td>Meera Shah</td><td>Green</td><td data-value="78">78</td><td data-value="2025-10-30">Oct 30, 2025</td><td class="status pass">Pass</td></tr>
+            <tr><td>Arjun Iyer</td><td>Blue</td><td data-value="59">59</td><td data-value="2025-10-30">Oct 30, 2025</td><td class="status fail">Retest</td></tr>
+            <tr><td>Priya Nair</td><td>Orange</td><td data-value="91">91</td><td data-value="2025-07-15">Jul 15, 2025</td><td class="status pass">Pass</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
